@@ -2,7 +2,12 @@
 
 Tutory è un'app web che fa da tutor personale per chi prepara l'esame **Cambridge C1 Advanced** partendo da un livello B2. È pensata per studenti italiani: spiega la grammatica in italiano, mette a confronto inglese e italiano e corregge gli errori tipici di chi parla italiano.
 
-L'ho progettata per me, per prepararmi all'esame studiando 90 minuti al giorno. L'ho costruita con **Claude Code**, l'assistente di programmazione di Anthropic.
+L'ho progettata per prepararmi io stesso all'esame. L'ho costruita con **Claude Code**, l'assistente di programmazione di Anthropic.
+
+**In breve**
+- **Per chi:** studenti italofoni che si preparano da soli al C1 Advanced, a partire dal B2.
+- **Come insegna:** una unit alla volta, con test d'ingresso e soglia 8/10; suggerimento prima della soluzione; quaderno degli errori con ripasso distanziato a 1, 3, 7 e 14 giorni (vedi *Le scelte didattiche, e perché*).
+- **Ruolo dell'IA:** Claude Code ha scritto il codice e i contenuti seguendo il metodo che ho definito io. L'app calcola in modo esatto tutto ciò che si può calcolare e usa l'IA solo per le risposte aperte (vedi *Come l'ho costruito con Claude Code*).
 
 **Provala**
 - **Demo senza account:** https://vinzacri-oss.github.io/Tutory/ . La lezione della Unit 1 funziona con esercizi già scritti e correzione automatica.
@@ -84,7 +89,7 @@ Quando la risposta resta sbagliata, la correzione ha sempre la stessa forma: ris
   - il formato della correzione;
   - il ripasso a 1-3-7-14 giorni.
 - Le sezioni dell'app, e l'aggiunta di Recupero e Impostazioni dopo averla usata.
-- Il tempo di studio (90 minuti al giorno) e il collegamento a Notion per tenere il registro.
+- Il collegamento facoltativo a Notion, per tenere il registro dei progressi.
 - La grafica (verde e viola, testo grande) e l'uso su iPhone e Mac.
 - Cosa tenere fuori dal progetto pubblico (dati personali, materiale Cambridge).
 
@@ -141,6 +146,7 @@ Restano sul tuo computer: il `.gitignore` li esclude dal repository. Le istruzio
 - La pronuncia non viene valutata: lo Speaking è giudicato sulla trascrizione.
 - I paper ufficiali Cambridge non sono inclusi, per copyright.
 - Le stime di punteggio sono indicative, non sostituiscono un test ufficiale.
+- Nelle unit 22-28 alcune voci di lessico (10 su 168) e due esempi di grammatica nella unit 22 non hanno ancora la frase d'esempio: sono da completare.
 
 ## Cosa ho imparato e come lo migliorerei
 
