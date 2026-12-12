@@ -1,0 +1,96 @@
+{
+  "_nota": "Esercizi della modalità demo, scritti a mano (originali). Si usano solo quando l'app è aperta fuori da Claude. Dentro Claude gli esercizi vengono generati ogni volta.",
+  "claudeUrl": "https://claude.ai/artifact/N9ZGmCcrVEnwEBvb2BtYuL",
+  "units": {
+    "1": {
+      "test": [
+        [
+          {"t":"mcq","q":"This soup ___ delicious. What's in it?","o":["is tasting","tastes","has tasted","is taste"],"a":1,"r":"Taste (= avere sapore) è un verbo di stato: present simple, non continuous.","h":"Qui il verbo descrive una qualità, non un'azione in corso."},
+          {"t":"mcq","q":"Can you turn the music down? I ___ to concentrate.","o":["try","am trying","tried","have try"],"a":1,"r":"Azione in corso adesso: present continuous.","h":"Succede proprio in questo momento?"},
+          {"t":"gap","q":"My brother ___ forever borrowing my clothes without asking!","a":["is"],"r":"Be + always/forever + -ing esprime un'abitudine che irrita.","h":"Manca l'ausiliare del present continuous."},
+          {"t":"gap","q":"The train to Leeds ___ at 7.15 tomorrow morning, so don't be late.","a":["leaves","departs","goes"],"r":"Orari e programmi ufficiali: present simple anche per il futuro.","h":"Pensa a un orario ferroviario."},
+          {"t":"wf","q":"Water ___ at 100 degrees Celsius.","w":"BOIL","a":["boils"],"r":"Verità generali: present simple (terza persona con -s).","h":"È un fatto scientifico sempre vero."},
+          {"t":"mcq","q":"We ___ dinner with the Smiths on Saturday – it's all arranged.","o":["have","are having","will have had","having"],"a":1,"r":"Impegni già organizzati: present continuous con valore di futuro.","h":"È un appuntamento già fissato."},
+          {"t":"gap","q":"___ you usually take the bus to work, or do you drive?","a":["do"],"r":"Domande sulle abitudini: do/does + soggetto + verbo base.","h":"Ausiliare del present simple."},
+          {"t":"wf","q":"Living costs are ___ all the time.","w":"INCREASE","a":["increasing"],"r":"Tendenza in evoluzione: present continuous.","h":"Dopo are serve la forma in -ing."},
+          {"t":"kwt","s":"It's not like Tom to be so rude.","k":"BEING","q":"Tom ___ today.","a":["is being very rude","is being really rude","is being so rude"],"r":"Be al continuous descrive un comportamento temporaneo, diverso dal solito.","h":"Tom di solito non è così: è un comportamento di oggi."},
+          {"t":"kwt","s":"My sister complains about her job all the time, which is annoying.","k":"ALWAYS","q":"My sister ___ about her job.","a":["is always complaining"],"r":"Always + present continuous per un'abitudine fastidiosa.","h":"Quale tempo verbale esprime irritazione con always?"},
+          {"t":"kwt","s":"The meeting is scheduled to start at nine.","k":"STARTS","q":"The meeting ___ o'clock.","a":["starts at nine","starts at 9"],"r":"Programmi fissati: present simple.","h":"Usa la parola chiave e l'ora."},
+          {"t":"kwt","s":"I've arranged to meet Sarah for lunch tomorrow.","k":"MEETING","q":"I ___ for lunch tomorrow.","a":["am meeting Sarah"],"r":"Accordi personali già presi: present continuous.","h":"È un appuntamento organizzato."},
+          {"t":"kwt","s":"What's the meaning of this word?","k":"MEAN","q":"What ___?","a":["does this word mean"],"r":"Domanda al present simple: what + does + soggetto + verbo base.","h":"Serve l'ausiliare does."},
+          {"t":"kwt","s":"I'm not sure this jacket belongs to me.","k":"THINK","q":"I ___ jacket is mine.","a":["do not think this","don't think this"],"r":"In inglese si nega think, non il verbo che segue (I don't think…).","h":"Diverso dall'italiano «penso che non»."}
+        ],
+        [
+          {"t":"mcq","q":"I ___ what you mean, but I don't agree.","o":["am seeing","see","have seen","seeing"],"a":1,"r":"See (= capire) è un verbo di stato: present simple.","h":"Qui see vuol dire capire."},
+          {"t":"mcq","q":"Sorry, I can't talk now – I ___ a shower.","o":["have","am having","had","have had"],"a":1,"r":"Have in espressioni d'azione (have a shower, have lunch) va al continuous.","h":"Sta succedendo adesso."},
+          {"t":"gap","q":"How often ___ your parents visit you?","a":["do"],"r":"How often + do/does: domanda sulla frequenza al present simple.","h":"Ausiliare per they."},
+          {"t":"gap","q":"The film ___ at 8 p.m., so we've got time for a pizza first.","a":["starts","begins"],"r":"Orari di eventi: present simple.","h":"Pensa al programma del cinema."},
+          {"t":"wf","q":"She ___ three languages fluently.","w":"SPEAK","a":["speaks"],"r":"Capacità e fatti stabili: present simple.","h":"Terza persona singolare."},
+          {"t":"mcq","q":"This week I ___ from home because the office is being renovated.","o":["work","am working","worked","works"],"a":1,"r":"Situazione temporanea: present continuous.","h":"Vale solo per questa settimana."},
+          {"t":"gap","q":"Why ___ you always interrupting me?","a":["are"],"r":"Always + present continuous per lamentarsi.","h":"Ausiliare del continuous con you."},
+          {"t":"wf","q":"The number of remote workers is ___ every year.","w":"GROW","a":["growing"],"r":"Cambiamento in corso: present continuous.","h":"Dopo is serve -ing."},
+          {"t":"kwt","s":"Jack has a temporary job in a café this summer.","k":"WORKING","q":"Jack ___ this summer.","a":["is working in a café","is working at a café","is working in a cafe","is working at a cafe"],"r":"Lavoro temporaneo: present continuous.","h":"È una situazione provvisoria."},
+          {"t":"kwt","s":"My flatmate keeps leaving dirty dishes in the sink, which drives me mad.","k":"FOREVER","q":"My flatmate ___ dirty dishes in the sink.","a":["is forever leaving"],"r":"Be + forever + -ing: abitudine irritante.","h":"Come always, ma con forever."},
+          {"t":"kwt","s":"According to the timetable, our flight departure is at 6 a.m.","k":"LEAVES","q":"According to the timetable, our flight ___ a.m.","a":["leaves at 6","leaves at six"],"r":"Orari: present simple.","h":"Verbo + at + ora."},
+          {"t":"kwt","s":"Do you know the owner of this car?","k":"BELONGS","q":"Do you know who ___ to?","a":["this car belongs"],"r":"Belong è un verbo di stato; nella domanda indiretta l'ordine è soggetto + verbo.","h":"Domanda indiretta: niente inversione."},
+          {"t":"kwt","s":"In my opinion, the plan won't work.","k":"THINK","q":"I ___ work.","a":["do not think the plan will","don't think the plan will"],"r":"Si nega think: I don't think + will.","h":"Diverso dall'italiano «penso che non»."},
+          {"t":"kwt","s":"We've booked a table at that new restaurant for Friday.","k":"EATING","q":"We ___ new restaurant on Friday.","a":["are eating at that","are eating out at that"],"r":"Programma già organizzato: present continuous.","h":"Il tavolo è già prenotato."}
+        ]
+      ],
+      "guided": [
+        {"t":"mcq","q":"I ___ the answer to this question.","o":["am knowing","know","knowing","am know"],"a":1,"r":"Know è un verbo di stato: non si usa al continuous.","h":"Know descrive uno stato mentale, non un'azione."},
+        {"t":"gap","q":"Listen! Somebody ___ knocking at the door.","a":["is"],"r":"Listen!/Look! introducono un'azione in corso: present continuous.","h":"Manca l'ausiliare."},
+        {"t":"kwt","s":"It's my habit to go jogging before breakfast.","k":"USUALLY","q":"I ___ before breakfast.","a":["usually go jogging"],"r":"Abitudini: present simple con avverbio di frequenza prima del verbo.","h":"L'avverbio va prima del verbo principale."},
+        {"t":"err","q":"I'm not believing a word he says.","a":["I don't believe a word he says","I do not believe a word he says"],"r":"Believe è un verbo di stato: present simple.","h":"Il verbo è di stato o d'azione?"},
+        {"t":"ord","w":["She","is","always","losing","her","keys"],"a":"She is always losing her keys","r":"Be + always + -ing: always va tra ausiliare e verbo.","h":"Comincia dal soggetto."},
+        {"t":"wf","q":"The company is currently ___ into Asian markets.","w":"EXPAND","a":["expanding"],"r":"Currently segnala un'azione in corso: present continuous.","h":"Currently = in questo periodo."}
+      ],
+      "solo": [
+        {"t":"mcq","q":"What time ___ the museum open on Sundays?","o":["is","does","do","has"],"a":1,"r":"Orari: present simple con does.","h":"Soggetto singolare."},
+        {"t":"gap","q":"I ___ staying with my aunt until I find a flat of my own.","a":["am"],"r":"Situazione temporanea: present continuous.","h":"Ausiliare con I."},
+        {"t":"wf","q":"He ___ two houses in the countryside.","w":"OWN","a":["owns"],"r":"Own (possedere) è un verbo di stato.","h":"Terza persona singolare."},
+        {"t":"kwt","s":"Your idea sounds great to me.","k":"THINK","q":"I ___ great idea.","a":["think it is a","think that is a","think yours is a","think it's a"],"r":"Think (= opinione) è un verbo di stato: present simple.","h":"Esprimi un'opinione."},
+        {"t":"err","q":"Water is boiling at 100 degrees.","a":["Water boils at 100 degrees"],"r":"Verità generali: present simple.","h":"È un fatto sempre vero."},
+        {"t":"mcq","q":"She ___ to the gym three times a week.","o":["goes","is going","go","going"],"a":0,"r":"Frequenza regolare: present simple.","h":"Three times a week indica un'abitudine."},
+        {"t":"gap","q":"My parents ___ moving to Spain next month – they've already sold the house.","a":["are"],"r":"Piano già deciso e organizzato: present continuous.","h":"Ausiliare con they."},
+        {"t":"kwt","s":"This coat isn't mine.","k":"BELONG","q":"This coat ___ me.","a":["does not belong to","doesn't belong to"],"r":"Belong to: verbo di stato, present simple.","h":"Negativa con does."}
+      ],
+      "transl": [
+        {"t":"tr","d":"it-en","q":"Di solito vado al lavoro in bicicletta, ma questa settimana prendo l'autobus.","a":["I usually cycle to work, but this week I'm taking the bus","I usually go to work by bike, but this week I'm taking the bus","I usually ride my bike to work, but this week I'm taking the bus"],"r":"Abitudine = present simple; situazione temporanea = present continuous.","h":"Due tempi diversi nella stessa frase."},
+        {"t":"tr","d":"en-it","q":"My brother is always complaining about the weather.","a":["Mio fratello si lamenta sempre del tempo","Mio fratello non fa che lamentarsi del tempo"],"r":"Always + continuous: in italiano spesso «non fa che…».","h":"Rendi anche il fastidio."},
+        {"t":"tr","d":"it-en","q":"Il treno parte alle 9 domani mattina.","a":["The train leaves at 9 tomorrow morning","The train departs at 9 tomorrow morning","The train leaves at nine tomorrow morning"],"r":"Orari: present simple anche per il futuro.","h":"Non serve will."},
+        {"t":"tr","d":"en-it","q":"I don't understand why she's being so unfriendly today.","a":["Non capisco perché oggi sia così scortese","Non capisco perché oggi sia così poco amichevole","Non capisco perché oggi si comporti in modo così scortese"],"r":"Be al continuous = comportamento del momento.","h":"Oggi, non sempre."},
+        {"t":"tr","d":"it-en","q":"Stasera ceniamo dai miei genitori.","a":["We're having dinner at my parents' tonight","We are having dinner at my parents' house tonight","We're having dinner with my parents tonight"],"r":"Impegno organizzato: present continuous.","h":"È già deciso."},
+        {"t":"tr","d":"en-it","q":"What does this sentence mean?","a":["Che cosa significa questa frase?","Cosa vuol dire questa frase?"],"r":"Mean = significare, voler dire.","h":"Domanda semplice."}
+      ],
+      "rem": [
+        {"t":"err","q":"This bag is belonging to my sister.","a":["This bag belongs to my sister"],"r":"Belong è un verbo di stato.","h":"Stato o azione?"},
+        {"t":"gap","q":"She ___ like coffee, so make her a tea.","a":["doesn't","does not"],"r":"Negativa del present simple: doesn't + verbo base.","h":"Terza persona singolare, negativa."},
+        {"t":"err","q":"Look! It rains again.","a":["Look! It's raining again","Look! It is raining again"],"r":"Look! = azione in corso: present continuous.","h":"Sta succedendo adesso."},
+        {"t":"wf","q":"I'm ___ of changing jobs.","w":"THINK","a":["thinking"],"r":"Think of/about (= considerare) si usa anche al continuous.","h":"Qui think è un'azione mentale in corso."},
+        {"t":"err","q":"I go to the dentist tomorrow at four – it's booked.","a":["I'm going to the dentist tomorrow at four – it's booked","I am going to the dentist tomorrow at four – it's booked","I'm going to the dentist tomorrow at four"],"r":"Appuntamento fissato: present continuous.","h":"È già prenotato."},
+        {"t":"kwt","s":"He's constantly checking his phone during meetings.","k":"ALWAYS","q":"He ___ his phone during meetings.","a":["is always checking"],"r":"Always + continuous: abitudine che irrita.","h":"Sostituisci constantly."}
+      ]
+    },
+    "2": {
+      "test": [
+        [
+          {"t":"mcq","q":"When I arrived, the film ___ already started.","o":["has","had","was","did"],"a":1,"r":"Azione precedente a un'altra nel passato: past perfect.","h":"Il film era iniziato prima che arrivassi."},
+          {"t":"mcq","q":"I ___ along the beach when I found an old coin.","o":["walked","was walking","had walked","have walked"],"a":1,"r":"Azione in corso interrotta da un'altra: past continuous + past simple.","h":"Stavo facendo cosa, quando…?"},
+          {"t":"gap","q":"We ___ to go camping every summer when I was a child.","a":["used"],"r":"Used to + verbo base: abitudini passate che non esistono più.","h":"Abitudine dell'infanzia."},
+          {"t":"gap","q":"She ___ been waiting for an hour when the bus finally came.","a":["had"],"r":"Past perfect continuous: durata fino a un momento del passato.","h":"Ausiliare del past perfect."},
+          {"t":"wf","q":"They ___ at university in 2015.","w":"MEET","a":["met"],"r":"Data precisa nel passato: past simple (verbo irregolare).","h":"Meet è irregolare."},
+          {"t":"mcq","q":"My grandfather ___ tell us stories every evening.","o":["would","was","had","has"],"a":0,"r":"Would + verbo base: azioni ripetute nel passato (non stati).","h":"Abitudine passata con un verbo d'azione."},
+          {"t":"gap","q":"What ___ you doing at eight o'clock last night?","a":["were"],"r":"Azione in corso in un momento preciso del passato: past continuous.","h":"Ausiliare con you."},
+          {"t":"wf","q":"By the time we got there, everyone had ___.","w":"LEAVE","a":["left"],"r":"By the time + past simple, past perfect nella principale.","h":"Participio passato irregolare."},
+          {"t":"kwt","s":"The guests arrived after we finished cooking.","k":"ALREADY","q":"When the guests arrived, we ___ cooking.","a":["had already finished"],"r":"Past perfect + already: azione completata prima di un'altra.","h":"Prima avevamo finito, poi sono arrivati."},
+          {"t":"kwt","s":"Smoking in restaurants was normal in the past, but it isn't now.","k":"USED","q":"People ___ in restaurants.","a":["used to smoke"],"r":"Used to: abitudine passata ora finita.","h":"Used + to + verbo base."},
+          {"t":"kwt","s":"The phone rang in the middle of my shower.","k":"HAVING","q":"I ___ when the phone rang.","a":["was having a shower"],"r":"Past continuous per l'azione interrotta.","h":"Cosa stavi facendo?"},
+          {"t":"kwt","s":"I had never eaten sushi before that trip.","k":"FIRST","q":"That trip was ___ eaten sushi.","a":["the first time I had","the first time i'd"],"r":"It/That was the first time + past perfect.","h":"The first time + soggetto + past perfect."},
+          {"t":"kwt","s":"She was tired because she had worked all day.","k":"BEEN","q":"She was tired because she ___ day.","a":["had been working all"],"r":"Past perfect continuous: attività prolungata prima di un momento passato.","h":"Had + been + -ing."},
+          {"t":"kwt","s":"The train left just before we got to the station.","k":"ALREADY","q":"When we got to the station, the train ___.","a":["had already left"],"r":"Past perfect + already: il treno è partito prima del nostro arrivo.","h":"Prima è partito il treno, poi siamo arrivati."}
+        ]
+      ]
+    }
+  }
+}

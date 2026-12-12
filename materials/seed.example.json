@@ -1,0 +1,12 @@
+{
+  "_nota": "ESEMPIO INVENTATO. Copia questo file come seed.json (stessa cartella) e metti i tuoi dati: unit -> [miglior voto, data, nota, test sotto 8]; err -> [frase sbagliata, forma corretta, regola, 'g' grammatica o 'l' lessico, data, passo di ripasso 0-3]. Il file seed.json non viene pubblicato (.gitignore).",
+  "units": {
+    "1": [9, "2026-01-10", "9", 0],
+    "2": [7.5, "2026-01-12", "7,5 - da riprendere", 1]
+  },
+  "err": [
+    ["I have seen that film last week", "I saw that film last week", "Con un tempo passato definito (last week, yesterday) si usa il past simple, non il present perfect.", "g", "2026-01-12", 0],
+    ["She gave me many useful informations", "She gave me a lot of useful information", "Information è non numerabile: niente plurale, niente 'many'.", "g", "2026-01-12", 1],
+    ["We must do a decision today", "We must make a decision today", "Collocazione: make a decision (non do).", "l", "2026-01-13", 0]
+  ]
+}

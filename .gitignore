@@ -1,0 +1,25 @@
+# Segreti e configurazioni locali
+.env
+.env.*
+*.pem
+*.key
+
+# Materiali personali o protetti da copyright (restano sul tuo computer)
+materials/*
+!materials/README.md
+!materials/*.example.json
+seed.json
+qr.svg
+
+# Backup ed export dei progressi
+tutory-backup-*.json
+backups/
+*.pdf
+*.m4a
+*.webm
+
+# Sistema e strumenti
+.DS_Store
+node_modules/
+*.log
+screenshots/

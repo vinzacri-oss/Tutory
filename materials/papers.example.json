@@ -1,0 +1,14 @@
+{
+  "_nota": "SCHEMA DI ESEMPIO, valori inventati. Copia come papers.json e inserisci i dati dei sample paper che hai scaricato legalmente. Pagine: p/<id>r-01.jpg (Reading), p/<id>l-1.jpg (Listening), p/<id>s-1.jpg (Speaking). Audio: a/<nome>.mp3. Nulla di questa cartella viene pubblicato tranne i file .example e il README.",
+  "mio1": {
+    "n": "Il mio paper 1",
+    "rp": 16,
+    "rpages": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+    "sp": [1, 2, 3],
+    "spk": {"p2": 2, "p3": 3},
+    "aud": ["mio1l1a", "mio1l1b", "mio1l1c", "mio1l2", "mio1l3", "mio1l4"],
+    "r": {"1": "A", "9": "parola", "17": "wordform", "25": [["prima metà accettata"], ["seconda metà accettata"]], "31": "C"},
+    "l": {"1": "B", "7": "parola esatta/variante"},
+    "w": [{"q": 1, "g": "Essay", "t": "Testo della traccia, copiato dal TUO paper (resta sul tuo computer)."}]
+  }
+}
