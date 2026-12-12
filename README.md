@@ -5,7 +5,7 @@ Tutory è un'app web che fa da tutor personale per chi prepara l'esame **Cambrid
 L'ho progettata per me, per prepararmi all'esame studiando 90 minuti al giorno. L'ho costruita con **Claude Code**, l'assistente di programmazione di Anthropic.
 
 **Provala**
-- **Demo senza account:** https://vinzacri-oss.github.io/tutory/ . La lezione della Unit 1 funziona con esercizi già scritti e correzione automatica.
+- **Demo senza account:** https://vinzacri-oss.github.io/Tutory/ . La lezione della Unit 1 funziona con esercizi già scritti e correzione automatica.
 - **Versione completa con l'IA:** https://claude.ai/artifact/N9ZGmCcrVEnwEBvb2BtYuL . Serve un account Claude. Gli esercizi sono generati e corretti da Claude, con chat e voce.
 
 | Dashboard (Mac) | Teoria (Mac) | Dashboard (iPhone) |
